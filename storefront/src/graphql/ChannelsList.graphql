@@ -1,0 +1,8 @@
+query ChannelsList {
+	channels {
+		id
+		slug
+		isActive
+		currencyCode
+	}
+}
